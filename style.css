@@ -1,0 +1,12 @@
+.active{
+    color:white;
+}
+.pressed{
+    padding: .5rem;
+    background-color: #ff58fe;
+}
+
+section{
+    display: grid;
+    grid-template-columns: 6rem 6rem;
+}
